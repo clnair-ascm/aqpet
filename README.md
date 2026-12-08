@@ -90,7 +90,7 @@ Function ('read_data') identifies and processes data files from a specific direc
 
  result <- read_data(params)
  head(result$df_origin)
- }
+ 
 ```
 Retrieve and load all RDS (R data storage) files with the appropriate format into a list. 
 
