@@ -85,7 +85,7 @@ Function ('read_data') identifies and processes data files from a specific direc
     datetime_format = "%Y-%m-%d %H:%M:%S",
     data_timerange = as.Date(c("2022-01-01", "2022-12-31")),
     dependent_variable = "target",
-    deweathered = FALSE
+    wenormed = FALSE
  )
 
  result <- read_data(params)
